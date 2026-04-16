@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "defaultColors": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "primary",       "color": "#0F172A", "name": "Primary"       },
+        { "slug": "primary-light", "color": "#1E293B", "name": "Primary Light" },
+        { "slug": "accent",        "color": "#E84B35", "name": "Accent"        },
+        { "slug": "accent-dark",   "color": "#C03C28", "name": "Accent Dark"   },
+        { "slug": "neutral-dark",  "color": "#1F2937", "name": "Neutral Dark"  },
+        { "slug": "neutral-700",   "color": "#374151", "name": "Neutral 700"   },
+        { "slug": "neutral-mid",   "color": "#6B7280", "name": "Neutral Mid"   },
+        { "slug": "neutral-300",   "color": "#D1D5DB", "name": "Neutral 300"   },
+        { "slug": "neutral-light", "color": "#F3F4F6", "name": "Neutral Light" },
+        { "slug": "neutral-50",    "color": "#F9FAFB", "name": "Neutral 50"    },
+        { "slug": "surface",       "color": "#FFFFFF", "name": "Surface"       },
+        { "slug": "surface-alt",   "color": "#F8FAFC", "name": "Surface Alt"   },
+        { "slug": "success",       "color": "#16A34A", "name": "Success"       },
+        { "slug": "white",         "color": "#FFFFFF", "name": "White"         },
+        { "slug": "black",         "color": "#000000", "name": "Black"         }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "slug":       "heading",
+          "name":       "Heading",
+          "fontFamily": "'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "slug":       "body",
+          "name":       "Body",
+          "fontFamily": "'Inter', ui-sans-serif, system-ui, 'Segoe UI', sans-serif"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "xs",   "size": "0.75rem",  "name": "XS"   },
+        { "slug": "sm",   "size": "0.875rem", "name": "SM"   },
+        { "slug": "base", "size": "1rem",     "name": "Base" },
+        { "slug": "lg",   "size": "1.125rem", "name": "LG"   },
+        { "slug": "xl",   "size": "1.25rem",  "name": "XL"   },
+        { "slug": "2xl",  "size": "1.5rem",   "name": "2XL"  },
+        { "slug": "3xl",  "size": "1.875rem", "name": "3XL"  },
+        { "slug": "4xl",  "size": "2.25rem",  "name": "4XL"  },
+        { "slug": "5xl",  "size": "3rem",     "name": "5XL"  },
+        { "slug": "6xl",  "size": "3.75rem",  "name": "6XL"  }
+      ]
+    },
+    "layout": {
+      "contentSize": "800px",
+      "wideSize":    "1280px"
+    }
+  }
+}

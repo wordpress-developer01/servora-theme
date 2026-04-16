@@ -1,0 +1,156 @@
+================================================================================
+SERVORA — PREMIUM CLASSIC WORDPRESS THEME FOR LOCAL SERVICE BUSINESSES
+Upwork Portfolio Reference
+================================================================================
+
+
+────────────────────────────────────────────────────────────────────────────────
+PROJECT TITLE
+────────────────────────────────────────────────────────────────────────────────
+
+Servora — Classic WordPress Theme for Local Service Businesses
+
+
+────────────────────────────────────────────────────────────────────────────────
+SHORT PROJECT DESCRIPTION
+────────────────────────────────────────────────────────────────────────────────
+
+A fully custom classic WordPress theme built for local service businesses —
+home services, health & beauty, auto, and food & hospitality. Designed to
+marketplace standards with a complete template structure, Customizer
+integration, reusable section components, and three purpose-built inner
+page templates.
+
+
+────────────────────────────────────────────────────────────────────────────────
+YOUR ROLE
+────────────────────────────────────────────────────────────────────────────────
+
+WordPress Theme Architect & Technical Lead
+
+Responsible for the full product conception, architecture decisions, feature
+scope, and quality direction throughout development. Defined the classic-theme
+structure, the Customizer integration strategy, the section component system,
+the CSS design token approach, and all inner page templates. Reviewed and
+directed every implementation detail from template hierarchy to responsive
+behavior.
+
+
+────────────────────────────────────────────────────────────────────────────────
+PROJECT DESCRIPTION
+────────────────────────────────────────────────────────────────────────────────
+
+Servora is a self-initiated commercial-style WordPress theme designed for
+small and medium-sized local service businesses. The target market includes
+plumbers, electricians, HVAC contractors, cleaning companies, handymen,
+clinics, beauty salons, barbershops, and similar service-oriented businesses
+that need a professional web presence without a large budget or a developer
+on staff.
+
+The theme is built on the classic WordPress template hierarchy — no block
+editor dependency, no Site Editor, no FSE architecture. This was a deliberate
+product decision to ensure maximum compatibility, simpler hosting requirements,
+and easier long-term maintenance for non-technical site owners. The public
+rendering layer is entirely PHP-driven, while a slim theme.json exposes the
+color palette and font scale inside the Gutenberg editor for content editing.
+
+The homepage is assembled from six independent section template-parts (hero,
+services, trust bar, testimonials, FAQ, CTA), each of which can be customized
+through the WordPress Customizer — including hero text, CTAs, phone number,
+email, address, footer tagline, and brand accent color. Three inner page
+templates handle the core conversion pages: a Contact / Get a Quote page with
+a structured quote request form, a Services Overview page with a full service
+grid, and an About Us page with company story, values grid, and team section.
+
+The CSS is built on a complete design token system (46+ custom properties for
+colors, typography, spacing, radii, and shadows) that keeps the visual language
+consistent and makes branding customization straightforward. JavaScript handles
+the mobile hamburger menu with keyboard accessibility, sticky header behavior,
+and scroll-triggered section animations.
+
+
+────────────────────────────────────────────────────────────────────────────────
+SKILLS / TOOLS / STACK
+────────────────────────────────────────────────────────────────────────────────
+
+  WordPress               Classic Theme Architecture     PHP Template Hierarchy
+  WordPress Customizer    theme.json (editor styles)     Template Parts / Components
+  CSS Custom Properties   Responsive Web Design          Mobile-First Layout
+  CSS Design Tokens       CSS Grid & Flexbox             Google Fonts Integration
+  Vanilla JavaScript      Keyboard Accessibility         WordPress Theme Standards
+  wp_enqueue_scripts      register_nav_menus             register_sidebar
+  add_theme_support       HTML5 Semantic Markup          Front-End Implementation
+  Gutenberg Compatibility Page Templates (classic)       Cross-browser Compatibility
+
+
+────────────────────────────────────────────────────────────────────────────────
+DELIVERABLES
+────────────────────────────────────────────────────────────────────────────────
+
+  Theme Architecture
+  ─────────────────
+  • Complete classic WordPress theme (style.css, functions.php, full template
+    hierarchy: front-page, page, single, archive, search, 404, comments)
+  • Modular inc/ structure: setup, enqueue, customizer, template functions,
+    template tags
+  • Slim theme.json v2 for editor color palette and font scale — no FSE
+    dependency in the public rendering layer
+
+  Homepage
+  ────────
+  • Two-column hero section with trust panel card, styled trust pills,
+    and dual CTA buttons
+  • Services section with 3-column card grid and reusable card component
+  • Trust bar (4 stats, dark background variant)
+  • Testimonials section (3-column card grid, reusable card component)
+  • FAQ section (two-column layout: sidebar + accordion-style Q&A list)
+  • CTA section with gradient background, quote button, and phone link
+
+  Inner Page Templates
+  ────────────────────
+  • Contact / Get a Quote — two-column layout with contact info panel,
+    emergency callout block, and structured quote request form
+  • Services Overview — full 2×3 service card grid, trust bar, CTA
+  • About Us — company story, featured image, 6-item values grid,
+    3-card team section, trust bar, CTA
+  • Full Width (no sidebar) — generic full-width content template
+  • Blank — header/footer-free template for landing pages
+
+  Components & Navigation
+  ────────────────────────
+  • Reusable service card component (PHP args, inline SVG icons)
+  • Reusable testimonial card component
+  • Sticky header with scroll shadow
+  • Mobile hamburger navigation with scroll lock, Escape-to-close,
+    click-outside close, and keyboard submenu support
+  • Footer with brand column, navigation column, contact column,
+    optional widget area, and bottom bar
+
+  Customizer Integration
+  ───────────────────────
+  • Hero: eyebrow label, H1, subtext, primary CTA, secondary CTA
+  • Contact: phone, email, address, header CTA text + URL
+  • Footer: tagline, copyright text
+  • Brand Colors: accent color (live preview), accent dark (hover state)
+
+  Styling & Assets
+  ─────────────────
+  • CSS design token system (46+ custom properties)
+  • Full responsive layout (breakpoints at 480px, 600px, 768px, 900px)
+  • navigation.js — mobile menu, sticky header, keyboard nav
+  • main.js — smooth scroll, IntersectionObserver section animations
+  • screenshot.png — 1200×900 theme preview image
+
+
+────────────────────────────────────────────────────────────────────────────────
+OPTIONAL PORTFOLIO NOTE
+────────────────────────────────────────────────────────────────────────────────
+
+Servora is a self-initiated project built to the standard of a commercial
+marketplace theme. It was developed to demonstrate classic WordPress theme
+architecture — product scope definition, modular structure, Customizer
+integration, and front-end implementation — for the local service business
+niche. No client attribution is claimed.
+
+
+================================================================================
